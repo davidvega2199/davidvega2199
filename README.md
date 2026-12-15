@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="David Vega. Convierto procesos desordenados en software que funciona." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portada-dark.svg">
+  <img src="assets/portada-light.svg" alt="David Vega. Convierto procesos desordenados en software que funciona." width="100%">
 </picture>
 
 Soy ingeniero industrial con especialización en Ingeniería de Software. Primero entiendo cómo trabaja un equipo; después construyo la aplicación que le quita el trabajo manual. Hoy lo hago sobre todo con **Laravel**, desde la base de datos hasta la interfaz.
@@ -12,13 +12,13 @@ Soy ingeniero industrial con especialización en Ingeniería de Software. Primer
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/vealabs.svg" alt="Ocho escalones, uno por semana" width="100%">
+<img src="assets/proyecto-vealabs.svg" alt="Ocho escalones, uno por semana" width="100%">
 <h3>VEA Labs</h3>
 <p>Plataforma de formación profesional de 8 semanas con un reto de IA por semana. Reúne 5 rutas, 23 cargos y 138 retos, con paneles para participantes, mentores, empresas y administradores.</p>
 <p><sub>Laravel · Tailwind CSS · Alpine.js · Pest · Código privado</sub></p>
 </td>
 <td width="50%" valign="top">
-<img src="assets/operacion.svg" alt="Documentos en cola que salen firmados" width="100%">
+<img src="assets/proyecto-operacion.svg" alt="Documentos en cola que salen firmados" width="100%">
 <h3>Plataforma de operación interna</h3>
 <p>Aplicación para una empresa industrial que reúne gestión humana, área comercial y documentos. Los PDF se generan en segundo plano, sin bloquear a quien los pide.</p>
 <p><sub>Laravel · Blade · JavaScript · Colas · Código privado</sub></p>
@@ -26,13 +26,13 @@ Soy ingeniero industrial con especialización en Ingeniería de Software. Primer
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/crm.svg" alt="Conversaciones que pasan a un tablero de ventas" width="100%">
+<img src="assets/proyecto-crm.svg" alt="Conversaciones que pasan a un tablero de ventas" width="100%">
 <h3>CRM conectado a WhatsApp</h3>
 <p>Sincroniza contactos y mensajes de WhatsApp, sigue cada venta y lleva los datos a tableros. El acceso es con inicio de sesión único.</p>
 <p><sub>Laravel · MySQL · Redis · API REST · SSO · Código privado</sub></p>
 </td>
 <td width="50%" valign="top">
-<img src="assets/chatbot.svg" alt="Conversación entre una persona y un chatbot" width="100%">
+<img src="assets/proyecto-chatbot.svg" alt="Conversación entre una persona y un chatbot" width="100%">
 <h3><a href="https://github.com/davidvega2199/Chat-bot-rasa">Chatbot de servicio al cliente</a></h3>
 <p>Asistente para una constructora que responde consultas de clientes en español, con su propia interfaz web.</p>
 <p><sub>Python · Rasa · HTML · Código público</sub></p>
