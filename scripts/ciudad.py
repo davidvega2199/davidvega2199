@@ -65,8 +65,8 @@ def dibujar(dias, t):
     desc = f"{total} contribuciones públicas en el último año, {activos} días activos. Mejor día: {f.day} de {MESES[f.month-1]}, con {mejor[3]}."
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 404" role="img" aria-labelledby="t d" font-family="{FONT}">'
             f'<title id="t">Un año de trabajo en GitHub</title><desc id="d">{desc}</desc>'
-            '<style>.b{transform-box:fill-box;transform-origin:50% 100%;animation:c .9s cubic-bezier(.16,1,.3,1) both}'
-            '@keyframes c{from{transform:scaleY(0)}}@media(prefers-reduced-motion:reduce){.b{animation:none}}</style>'
+            '<style>.b{transform-box:fill-box;transform-origin:50% 100%;animation:c 12s cubic-bezier(.3,1,.4,1) infinite both}'
+            '@keyframes c{0%{transform:scaleY(.04)}9%,90%{transform:none}97%,100%{transform:scaleY(.04)}}@media(prefers-reduced-motion:reduce){.b{animation:none}}</style>'
             + dato(0, total, "contribuciones en un año") + dato(330, activos, "días activos")
             + dato(560, mejor[3], f"el mejor día, {f.day} de {MESES[f.month-1]}")
             + "\n".join(out) + "</svg>\n"), desc

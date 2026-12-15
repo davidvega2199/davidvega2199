@@ -1,11 +1,19 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/portada-ia-dark.svg">
-  <img src="assets/portada-ia-light.svg" alt="David Vega. Construyo agentes de IA que hacen trabajo real." width="100%">
-</picture>
+<img src="assets/portada.svg" alt="David Vega. Construyo agentes de IA que hacen trabajo real: sistemas multiagente, servidores MCP, video con IA y automatización." width="100%">
 
 Soy ingeniero industrial, especializado en Ingeniería de Software y **experto en inteligencia artificial aplicada a empresas**. Construyo agentes que consultan datos reales, ejecutan tareas y respetan los permisos de cada persona. Los integro con **Laravel** en las aplicaciones que el equipo ya usa.
 
 [LinkedIn](https://www.linkedin.com/in/davidvega2199) · [davidvega2199@gmail.com](mailto:davidvega2199@gmail.com) · Colombia
+
+## Qué hago con IA
+
+<img src="assets/que-hago-ia.svg" alt="Agentes, servidores MCP, video, imagen y voz, automatización, conocimiento y datos." width="100%">
+
+- **Agentes de IA:** asistentes con un cargo y herramientas propias, solos o en equipo.
+- **Servidores MCP a la medida:** conecto la IA con la herramienta que tu equipo ya usa, desde un ERP hasta un programa de diseño.
+- **Video, imagen y voz:** genero y edito contenido con IA, del guion a la pieza final.
+- **Automatización de procesos:** tareas programadas, documentos, firmas, correo y WhatsApp.
+- **Conocimiento de la empresa:** asistentes que responden con tus documentos y respetan los permisos.
+- **Datos:** consultas en lenguaje natural, informes y tableros.
 
 ## Sistemas de agentes empresariales
 
@@ -89,7 +97,7 @@ Cada edificio es un día. Los dorados son los de más trabajo.
 
 ## Con qué trabajo
 
-**Inteligencia artificial:** sistemas multiagente, agentes con herramientas, diseño de prompts, bases de conocimiento, voz a texto, Claude Code, servidores MCP y Rasa.
+**Inteligencia artificial:** sistemas multiagente, agentes con herramientas, diseño de prompts, bases de conocimiento, voz a texto, generación de video e imagen, Claude Code, servidores MCP y Rasa.
 
 **Desarrollo:** PHP, Laravel, Blade, JavaScript, Tailwind CSS, Alpine.js, MySQL y Git.
 
@@ -99,8 +107,8 @@ Cada edificio es un día. Los dorados son los de más trabajo.
 
 **También he usado:** React, Node.js, Java, Spring Boot, .NET, PostgreSQL y SQL Server.
 
-## Hablemos
+<a href="mailto:davidvega2199@gmail.com"><img src="assets/cierre.svg" alt="Pongamos la IA a trabajar. Escríbeme." width="100%"></a>
 
-¿Quieres que un agente de IA se encargue de un proceso de tu empresa? [Escríbeme](mailto:davidvega2199@gmail.com) y lo revisamos.
+¿Necesitas un agente, un servidor MCP o un video hecho con IA? Escríbeme a [davidvega2199@gmail.com](mailto:davidvega2199@gmail.com) y vemos qué se puede hacer.
 
 <sub>Industrial engineer and applied AI expert based in Colombia. I design and build enterprise multi-agent systems.</sub>
