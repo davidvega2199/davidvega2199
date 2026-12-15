@@ -7,7 +7,20 @@ Soy ingeniero industrial, especializado en Ingeniería de Software y **experto e
 
 [LinkedIn](https://www.linkedin.com/in/davidvega2199) · [davidvega2199@gmail.com](mailto:davidvega2199@gmail.com) · Colombia
 
-## Lo que he construido
+## Sistemas de agentes empresariales
+
+<img src="assets/sistema-agentes.svg" alt="Arquitectura: las solicitudes llegan por chat, voz, correo o tareas a una plataforma que las pasa a agentes especializados. Los agentes trabajan con el ERP, documentos, conocimiento y Google Drive, con permisos, auditoría y control de consumo." width="100%">
+
+Diseño y construyo sistemas donde varios agentes trabajan como un equipo, cada uno con un cargo, un alcance y unas herramientas. Estos son los que he construido:
+
+- **Plataforma multiagente:** un solo panel para conversar con cada agente, programarle tareas y seguir su trabajo, con organigrama y centro de control.
+- **Agentes de compras y ventas:** consultan en el ERP las órdenes, los pedidos atrasados y las aprobaciones pendientes.
+- **Agente de calidad:** encuentra el procedimiento vigente y tramita la firma y la publicación de documentos cuando el responsable lo ordena.
+- **Agente de ingeniería:** resuelve consultas técnicas con normas y documentación interna, y entrega los archivos listos.
+- **Asistente de ayuda interna:** explica cómo usar la plataforma y reconoce cuando algo no está documentado.
+- **Gobierno de agentes:** permisos por persona, auditoría de conversaciones, calificación de respuestas y medición del consumo.
+
+## Proyectos
 
 <table>
 <tr>
@@ -65,7 +78,7 @@ Cada edificio es un día. Los dorados son los de más trabajo.
 
 ## Con qué trabajo
 
-**Inteligencia artificial:** agentes con herramientas, diseño de prompts, bases de conocimiento, voz a texto, Claude Code, MCP y Rasa.
+**Inteligencia artificial:** sistemas multiagente, agentes con herramientas, diseño de prompts, bases de conocimiento, voz a texto, Claude Code, MCP y Rasa.
 
 **Desarrollo:** PHP, Laravel, Blade, JavaScript, Tailwind CSS, Alpine.js, MySQL y Git.
 
@@ -77,4 +90,4 @@ Cada edificio es un día. Los dorados son los de más trabajo.
 
 ¿Quieres que un agente de IA se encargue de un proceso de tu empresa? [Escríbeme](mailto:davidvega2199@gmail.com) y lo revisamos.
 
-<sub>Industrial engineer and applied AI expert based in Colombia. I build AI agents that do real work inside companies.</sub>
+<sub>Industrial engineer and applied AI expert based in Colombia. I design and build enterprise multi-agent systems.</sub>
