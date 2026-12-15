@@ -1,15 +1,29 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/portada-dark.svg">
-  <img src="assets/portada-light.svg" alt="David Vega. Convierto procesos desordenados en software que funciona." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portada-ia-dark.svg">
+  <img src="assets/portada-ia-light.svg" alt="David Vega. Construyo agentes de IA que hacen trabajo real." width="100%">
 </picture>
 
-Soy ingeniero industrial con especialización en Ingeniería de Software. Primero entiendo cómo trabaja un equipo; después construyo la aplicación que le quita el trabajo manual. Hoy lo hago sobre todo con **Laravel**, desde la base de datos hasta la interfaz.
+Soy ingeniero industrial, especializado en Ingeniería de Software y **experto en inteligencia artificial aplicada a empresas**. Construyo agentes que consultan datos reales, ejecutan tareas y respetan los permisos de cada persona. Los integro con **Laravel** en las aplicaciones que el equipo ya usa.
 
 [LinkedIn](https://www.linkedin.com/in/davidvega2199) · [davidvega2199@gmail.com](mailto:davidvega2199@gmail.com) · Colombia
 
 ## Lo que he construido
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/proyecto-agentes.svg" alt="Un agente de IA que consulta datos, documentos y voz, y completa tareas" width="100%">
+<h3>Agentes de IA para una empresa industrial</h3>
+<p>Conversan por chat y notas de voz, consultan compras y ventas, y ejecutan tareas programadas. Cada agente tiene su alcance y sus conversaciones se pueden auditar.</p>
+<p><sub>Agentes · Laravel · Redis · Código privado</sub></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/proyecto-conocimiento.svg" alt="Un asistente encuentra las notas correctas y escribe la respuesta" width="100%">
+<h3>Asistente con conocimiento propio</h3>
+<p>Responde con la documentación interna de la plataforma. Filtra las notas según los permisos de quien pregunta y avisa cuando algo no está documentado.</p>
+<p><sub>IA generativa · Base de conocimiento · Laravel · Código privado</sub></p>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <img src="assets/proyecto-vealabs.svg" alt="Ocho escalones, uno por semana" width="100%">
@@ -19,8 +33,8 @@ Soy ingeniero industrial con especialización en Ingeniería de Software. Primer
 </td>
 <td width="50%" valign="top">
 <img src="assets/proyecto-operacion.svg" alt="Documentos en cola que salen firmados" width="100%">
-<h3>Plataforma de operación interna</h3>
-<p>Aplicación para una empresa industrial que reúne gestión humana, área comercial y documentos. Los PDF se generan en segundo plano, sin bloquear a quien los pide.</p>
+<h3>Documentos y firma electrónica</h3>
+<p>Los documentos se generan en segundo plano y se firman con PIN y evidencia. Un agente también puede tramitarlos desde el chat.</p>
 <p><sub>Laravel · Blade · JavaScript · Colas · Código privado</sub></p>
 </td>
 </tr>
@@ -51,7 +65,9 @@ Cada edificio es un día. Los dorados son los de más trabajo.
 
 ## Con qué trabajo
 
-**Cada día:** PHP, Laravel, Blade, JavaScript, Tailwind CSS, Alpine.js, MySQL y Git.
+**Inteligencia artificial:** agentes con herramientas, diseño de prompts, bases de conocimiento, voz a texto, Claude Code, MCP y Rasa.
+
+**Desarrollo:** PHP, Laravel, Blade, JavaScript, Tailwind CSS, Alpine.js, MySQL y Git.
 
 **Datos:** SQL, Python y Power BI.
 
@@ -59,6 +75,6 @@ Cada edificio es un día. Los dorados son los de más trabajo.
 
 ## Hablemos
 
-¿Tu equipo tiene un proceso que todavía vive en hojas de cálculo y chats? [Escríbeme](mailto:davidvega2199@gmail.com) y lo revisamos.
+¿Quieres que un agente de IA se encargue de un proceso de tu empresa? [Escríbeme](mailto:davidvega2199@gmail.com) y lo revisamos.
 
-<sub>Industrial engineer and full-stack developer based in Colombia. I turn messy business processes into Laravel applications.</sub>
+<sub>Industrial engineer and applied AI expert based in Colombia. I build AI agents that do real work inside companies.</sub>

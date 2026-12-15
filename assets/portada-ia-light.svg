@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 484" role="img" aria-labelledby="t d" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif"><title id="t">David Vega</title><desc id="d">Piezas sueltas que vuelan y encajan hasta formar el nombre David Vega. Unas pocas siguen llegando.</desc>
-<style>.q{fill:#F0F6FC;animation:w 9s linear infinite}.p{transform-box:fill-box;transform-origin:center;animation:i 1.5s cubic-bezier(.16,1,.3,1) both}.l{animation:d 7s ease-in-out infinite alternate}
+<style>.q{fill:#1F2328;animation:w 9s linear infinite}.p{transform-box:fill-box;transform-origin:center;animation:i 1.5s cubic-bezier(.16,1,.3,1) both}.l{animation:d 7s ease-in-out infinite alternate}
 @keyframes i{from{transform:translate(var(--x),var(--y)) rotate(var(--a)) scale(.6)}}
-@keyframes w{0%,9%,100%{fill:#F0F6FC}3%{fill:#F2B52E}6%{fill:#5E93BB}}
+@keyframes w{0%,9%,100%{fill:#1F2328}3%{fill:#E09A00}6%{fill:#4A82AD}}
 @keyframes d{from{transform:translate(0,-7px)}to{transform:translate(-9px,8px)}}
 @media(prefers-reduced-motion:reduce){.p,.q,.l{animation:none}}</style>
 <g class="p" style="--x:200px;--y:381px;--a:-136deg;animation-delay:50ms"><rect class="q" style="animation-delay:2600ms" x="0.0" y="4.0" width="28.6" height="23" rx="3"/></g>
@@ -148,9 +148,9 @@
 <g class="p" style="--x:-643px;--y:-204px;--a:162deg;animation-delay:1077ms"><rect class="q" style="animation-delay:4785ms" x="695.2" y="342.0" width="28.6" height="23" rx="3"/></g>
 <g class="p" style="--x:-140px;--y:-305px;--a:51deg;animation-delay:1035ms"><rect class="q" style="animation-delay:4550ms" x="568.8" y="368.0" width="28.6" height="23" rx="3"/></g>
 <g class="p" style="--x:-453px;--y:9px;--a:-170deg;animation-delay:1120ms"><rect class="q" style="animation-delay:4830ms" x="695.2" y="368.0" width="28.6" height="23" rx="3"/></g>
-<g class="l" style="animation-delay:-0.0s;animation-duration:6s"><rect x="752" y="236" width="28.6" height="23" rx="3" fill="#F2B52E" transform="rotate(-14 766 247)"/></g>
-<g class="l" style="animation-delay:-1.7s;animation-duration:7s"><rect x="822" y="262" width="28.6" height="23" rx="3" fill="#F2B52E" transform="rotate(22 836 273)"/></g>
-<g class="l" style="animation-delay:-3.4s;animation-duration:8s"><rect x="770" y="306" width="28.6" height="23" rx="3" fill="#F2B52E" transform="rotate(38 784 317)"/></g>
-<g class="l" style="animation-delay:-5.1s;animation-duration:9s"><rect x="836" y="338" width="28.6" height="23" rx="3" fill="#F2B52E" transform="rotate(-30 850 349)"/></g>
-<g class="l" style="animation-delay:-6.8s;animation-duration:10s"><rect x="786" y="374" width="28.6" height="23" rx="3" fill="#F2B52E" transform="rotate(9 800 385)"/></g>
-<text x="0" y="460" font-size="31" font-weight="600" fill="#F0F6FC">Convierto procesos desordenados en software que funciona.</text></svg>
+<g class="l" style="animation-delay:-0.0s;animation-duration:6s"><rect x="752" y="236" width="28.6" height="23" rx="3" fill="#E09A00" transform="rotate(-14 766 247)"/></g>
+<g class="l" style="animation-delay:-1.7s;animation-duration:7s"><rect x="822" y="262" width="28.6" height="23" rx="3" fill="#E09A00" transform="rotate(22 836 273)"/></g>
+<g class="l" style="animation-delay:-3.4s;animation-duration:8s"><rect x="770" y="306" width="28.6" height="23" rx="3" fill="#E09A00" transform="rotate(38 784 317)"/></g>
+<g class="l" style="animation-delay:-5.1s;animation-duration:9s"><rect x="836" y="338" width="28.6" height="23" rx="3" fill="#E09A00" transform="rotate(-30 850 349)"/></g>
+<g class="l" style="animation-delay:-6.8s;animation-duration:10s"><rect x="786" y="374" width="28.6" height="23" rx="3" fill="#E09A00" transform="rotate(9 800 385)"/></g>
+<text x="0" y="460" font-size="36" font-weight="600" fill="#1F2328">Construyo agentes de IA que hacen trabajo real.</text></svg>
