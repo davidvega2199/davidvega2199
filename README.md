@@ -1,14 +1,55 @@
-<h1 align="center">Hola 👋, Me llamo David Vega</h1>
-<h3 align="center">Soy un ingeniero industrial con Especialización en Ingeniería de Software apasionado por el Frontend y Data analytics</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" alt="David Vega. Convierto procesos desordenados en software que funciona." width="100%">
+</picture>
 
-- 💬 Ask me about **Html, css, javascript, react.js**
+Soy ingeniero industrial con especialización en Ingeniería de Software. Primero entiendo cómo trabaja un equipo; después construyo la aplicación que le quita el trabajo manual. Hoy lo hago sobre todo con **Laravel**, desde la base de datos hasta la interfaz.
 
-- 📫 How to reach me **davidvega2199@gmail.com**
+[LinkedIn](https://www.linkedin.com/in/davidvega2199) · [davidvega2199@gmail.com](mailto:davidvega2199@gmail.com) · Colombia
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/davidvega2199" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="davidvega2199" height="30" width="40" /></a>
-</p>
+## Lo que he construido
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> </p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/vealabs.svg" alt="Ocho escalones, uno por semana" width="100%">
+<h3>VEA Labs</h3>
+<p>Plataforma de formación profesional de 8 semanas con un reto de IA por semana. Reúne 5 rutas, 23 cargos y 138 retos, con paneles para participantes, mentores, empresas y administradores.</p>
+<p><sub>Laravel · Tailwind CSS · Alpine.js · Pest · Código privado</sub></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/operacion.svg" alt="Documentos en cola que salen firmados" width="100%">
+<h3>Plataforma de operación interna</h3>
+<p>Aplicación para una empresa industrial que reúne gestión humana, área comercial y documentos. Los PDF se generan en segundo plano, sin bloquear a quien los pide.</p>
+<p><sub>Laravel · Blade · JavaScript · Colas · Código privado</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/crm.svg" alt="Conversaciones que pasan a un tablero de ventas" width="100%">
+<h3>CRM conectado a WhatsApp</h3>
+<p>Sincroniza contactos y mensajes de WhatsApp, sigue cada venta y lleva los datos a tableros. El acceso es con inicio de sesión único.</p>
+<p><sub>Laravel · MySQL · Redis · API REST · SSO · Código privado</sub></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/chatbot.svg" alt="Conversación entre una persona y un chatbot" width="100%">
+<h3><a href="https://github.com/davidvega2199/Chat-bot-rasa">Chatbot de servicio al cliente</a></h3>
+<p>Asistente para una constructora que responde consultas de clientes en español, con su propia interfaz web.</p>
+<p><sub>Python · Rasa · HTML · Código público</sub></p>
+</td>
+</tr>
+</table>
+
+## Con qué trabajo
+
+**Cada día:** PHP, Laravel, Blade, JavaScript, Tailwind CSS, Alpine.js, MySQL y Git.
+
+**Datos:** SQL, Python y Power BI.
+
+**También he usado:** React, Node.js, Java, Spring Boot, .NET, PostgreSQL y SQL Server.
+
+## Hablemos
+
+¿Tu equipo tiene un proceso que todavía vive en hojas de cálculo y chats? [Escríbeme](mailto:davidvega2199@gmail.com) y lo revisamos.
+
+<sub>Industrial engineer and full-stack developer based in Colombia. I turn messy business processes into Laravel applications.</sub>
