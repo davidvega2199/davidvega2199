@@ -20,6 +20,17 @@ Diseño y construyo sistemas donde varios agentes trabajan como un equipo, cada 
 - **Asistente de ayuda interna:** explica cómo usar la plataforma y reconoce cuando algo no está documentado.
 - **Gobierno de agentes:** permisos por persona, auditoría de conversaciones, calificación de respuestas y medición del consumo.
 
+### IA conectada a software de ingeniería
+
+<img src="assets/ia-ingenieria.svg" alt="Un plano acotado en AutoCAD, una pieza 3D en Inventor, un esquema eléctrico en EPLAN y una línea de producción en FlexSim." width="100%">
+
+También construí conectores MCP para que la IA trabaje dentro de los programas que usa un equipo de ingeniería:
+
+- **AutoCAD:** dibuja y acota planos, llena cajetines, revisa el resultado y exporta a PDF.
+- **Inventor:** modela piezas y ensamblajes, y saca planos y listas de materiales.
+- **EPLAN:** consulta esquemas eléctricos, verifica proyectos y exporta informes.
+- **FlexSim:** crea modelos de simulación, los ejecuta y compara escenarios.
+
 ## Proyectos
 
 <table>
@@ -78,11 +89,13 @@ Cada edificio es un día. Los dorados son los de más trabajo.
 
 ## Con qué trabajo
 
-**Inteligencia artificial:** sistemas multiagente, agentes con herramientas, diseño de prompts, bases de conocimiento, voz a texto, Claude Code, MCP y Rasa.
+**Inteligencia artificial:** sistemas multiagente, agentes con herramientas, diseño de prompts, bases de conocimiento, voz a texto, Claude Code, servidores MCP y Rasa.
 
 **Desarrollo:** PHP, Laravel, Blade, JavaScript, Tailwind CSS, Alpine.js, MySQL y Git.
 
 **Datos:** SQL, Python y Power BI.
+
+**Ingeniería:** AutoCAD, Inventor, EPLAN y FlexSim.
 
 **También he usado:** React, Node.js, Java, Spring Boot, .NET, PostgreSQL y SQL Server.
 
