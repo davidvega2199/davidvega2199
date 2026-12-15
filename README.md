@@ -40,6 +40,15 @@ Soy ingeniero industrial con especialización en Ingeniería de Software. Primer
 </tr>
 </table>
 
+## Un año construyendo
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ciudad-dark.svg">
+  <img src="assets/ciudad-light.svg" alt="Mis contribuciones públicas del último año dibujadas como una ciudad: cada edificio es un día y su altura es la cantidad de trabajo." width="100%">
+</picture>
+
+Cada edificio es un día. Los dorados son los de más trabajo.
+
 ## Con qué trabajo
 
 **Cada día:** PHP, Laravel, Blade, JavaScript, Tailwind CSS, Alpine.js, MySQL y Git.
